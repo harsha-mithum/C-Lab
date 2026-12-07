@@ -1,0 +1,6 @@
+# TrainID|TrainName|TrainType|SeatCapacity|TicketPrice
+TR001|Udarata Menike|Express|100|1500.00
+TR002|Podi Menike Intercity|Intercity|150|2000.00
+TR003|Ruhunu Kumari|Normal|200|800.00
+TR004|Badulla Night Mail|Night Mail|120|1200.00
+TR005|Ella Odyssey|Luxury|80|3000.00

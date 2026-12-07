@@ -1,0 +1,5 @@
+# AccountNo|Name|Category|Address|Phone|ElecMeterNo|WaterMeterNo|LastElecReading|LastWaterReading|RegisteredDate
+ACC1001|Kamal Perera|Domestic|45 Galle Road, Colombo|0771234567|EM-1001|WM-1001|260.00|75.00|2026-10-01
+ACC1002|Lanka Mart Pvt Ltd|Commercial|12 Kandy Road, Kadawatha|0112345678|EM-1002|WM-1002|550.00|125.00|2026-10-05
+ACC1003|Apex Textiles Ltd|Industrial|Plot 9, Biyagama EPZ|0112987654|EM-1003|WM-1003|1200.00|250.00|2026-10-10
+ACC1004|Central Public Library|Government|100 Town Hall, Colombo|0112691234|EM-1004|WM-1004|25.00|8.00|2026-10-12

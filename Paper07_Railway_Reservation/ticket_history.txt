@@ -1,0 +1,2 @@
+# TicketID|ScheduleID|TrainID|PassengerID|PassengerCategory|PriorityRank|SeatNumber|SeatZone|BookingDate|ArchiveDate|BasePrice|DiscountRate|DiscountAmount|FinalAmount|FinalStatus|Remarks
+TKT0005|SCH001|TR001|P005|Student|4|12|GENERAL|2026-12-07|2026-12-07|1500.00|10.00|150.00|1350.00|CANCELLED|Travel postponed

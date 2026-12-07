@@ -1,0 +1,4 @@
+# MovieID|Title|Genre|Language|DurationMin|Rating
+M001|Interstellar|Sci-Fi|English|169|PG-13
+M002|Inception|Thriller|English|148|PG-13
+M003|The Dark Knight|Action|English|152|PG-13

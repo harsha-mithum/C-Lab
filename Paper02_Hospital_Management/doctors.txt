@@ -1,0 +1,6 @@
+# DoctorID|Name|Department|Qualification|Phone|DailyCapacity|ConsultationFee|Available
+D001|Anura Bandara|General Medicine|MBBS, MD|0772001001|20|1500.00|1
+D002|Dilani Wijesekera|Pediatrics|MBBS, DCH|0772001002|15|2000.00|1
+D003|Heshan Gunawardena|Cardiology|MBBS, MD Cardiology|0772001003|10|3500.00|1
+D004|Tharindu Senanayake|Dental|BDS, MS|0772001004|12|2500.00|1
+D005|Chaminda Ratnayake|Orthopedics|MBBS, MS Ortho|0772001005|10|3000.00|1

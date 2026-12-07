@@ -1,0 +1,8 @@
+# SubjectCode|SubjectName|Department|Credits
+CS101|C Programming|Computer Science|3
+CS102|Data Structures|Computer Science|4
+IT101|Database Systems|Information Technology|3
+SE101|Software Engineering|Software Engineering|3
+BM101|Business Analytics|Business Management|3
+IT102|Computer Networks|Information Technology|3
+ENG101|Engineering Maths|Engineering|4

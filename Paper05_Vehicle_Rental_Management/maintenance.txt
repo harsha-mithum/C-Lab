@@ -1,0 +1,2 @@
+# MaintenanceID|VehicleID|Description|StartDate|EndDate|Cost|Status
+MNT0001|VEH004|Brake pad replacement and engine service|2026-12-07|2026-12-08|28500.00|COMPLETED

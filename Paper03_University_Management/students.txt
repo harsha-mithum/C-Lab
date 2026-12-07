@@ -1,0 +1,5 @@
+# StudentID|Name|Department|Category|Year|Phone|Email
+STU001|Amara Perera|Computer Science|Local|2|0771234567|amara@uni.edu
+STU002|Nimal Silva|Information Technology|International|3|0719876543|nimal@uni.edu
+STU003|Kavindi Fernando|Software Engineering|Scholarship|1|0765554433|kavindi@uni.edu
+STU004|Ruwan K. Bandara|Business Management|Local|2|0752223344|ruwan@uni.edu

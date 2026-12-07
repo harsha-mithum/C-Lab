@@ -1,0 +1,5 @@
+# TreatmentID|AppointmentID|PatientID|DoctorID|Department|CompletionDate|Diagnosis|Prescription|TreatmentCharge
+TRT0001|APT0002|P004|D003|Cardiology|2026-12-10|Acute Chest Pain - ECG Monitoring|Aspirin 75mg, GTN, Observation|4500.00
+TRT0002|APT0003|P002|D001|General Medicine|2026-12-10|Viral Fever|Paracetamol 500mg TDS, Fluids|1000.00
+TRT0003|APT0004|P003|D004|Dental|2026-12-10|Dental Caries - Molar Filling|Composite Filling, Ibuprofen 400mg|1500.00
+TRT0004|APT0001|P001|D003|Cardiology|2026-12-10|Hypertension Follow-up|Losartan 50mg OD, Low-salt diet|500.00

@@ -1,0 +1,4 @@
+# CustomerID|Name|Phone|Email|Category
+C001|Nimal Perera|0771234567|nimal@mail.com|VIP
+C002|Kavindi Silva|0712345678|kavindi@uni.lk|Student
+C003|Kasun Fernando|0769876543|N/A|Regular

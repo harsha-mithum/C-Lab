@@ -1,0 +1,6 @@
+# ProductID|Name|Category|UnitPrice|Quantity
+PRD001|Premium Basmati Rice 5kg|Food|1900.00|10
+PRD002|Ceylon Iced Tea 1L|Beverages|350.00|2
+PRD003|LED Desk Lamp|Electronics|4500.00|10
+PRD004|Cotton Polo Shirt|Clothing|2200.00|12
+PRD005|Liquid Dish Wash 1L|Household|650.00|13

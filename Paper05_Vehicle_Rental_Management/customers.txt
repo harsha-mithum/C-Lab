@@ -1,0 +1,5 @@
+# CustomerID|Name|Phone|LicenseNo|Email|Type
+CUST001|Alice Perera|0771234567|DL-9001|alice@example.com|Premium
+CUST002|Bob Fernando|0772345678|DL-9002|bob@corp.lk|Corporate
+CUST003|Chathura Silva|0773456789|DL-9003|chathura@mail.lk|Registered
+CUST004|Dilani Jayawardena|0774567890|DL-9004|dilani@guest.lk|Guest

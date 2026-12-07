@@ -1,0 +1,6 @@
+# PaymentID|ServiceCategory|ReferenceID|VehicleNumber|VehicleType|OwnerName|CustomerCategory|ServiceDetail|PaymentDate|PaymentTime|BaseAmount|DiscountRate|DiscountAmount|FinalAmount
+PAY0001|PARKING|PK0001|CAB-1234|Car|Nimal Perera|Disabled|Parking C01 (3h)|2026-12-07|11:30|140.00|60.00|84.00|56.00
+PAY0002|PARKING|PK0003|BJA-7788|Motorcycle|Saman Fernando|VIP|Parking M01 (1h)|2026-12-07|09:15|20.00|50.00|10.00|10.00
+PAY0003|WASHING|WA0004|CAB-1234|Car|Nimal Perera|Disabled|Full Wash (Bay 1)|2026-12-07|10:55|1000.00|60.00|600.00|400.00
+PAY0004|WASHING|WA0001|WP-KX-5500|Car|Kamal Silva|Guest|Full Wash (Bay 1)|2026-12-07|11:50|1000.00|0.00|0.00|1000.00
+PAY0005|WASHING|WA0003|NA-9901|Bus|Ruwan Jayasinghe|Staff|Premium Wash (Bay 3)|2026-12-07|10:58|1500.00|30.00|450.00|1050.00

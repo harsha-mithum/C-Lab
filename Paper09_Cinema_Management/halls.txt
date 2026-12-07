@@ -1,0 +1,5 @@
+# HallID|Name|Capacity|Rows|Cols|NormalRows|SilverRows|GoldRows|PlatinumRows
+1|Hall 1|100|10|10|3|3|2|2
+2|Hall 2|80|8|10|2|2|2|2
+3|Hall 3|60|6|10|2|2|1|1
+4|Hall 4|50|5|10|2|1|1|1

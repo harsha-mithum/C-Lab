@@ -1,0 +1,3 @@
+# AppointmentID|VehicleNumber|VehicleType|OwnerName|Phone|CustomerCategory|WashService|Date|TimeSlot|BayNumber|ServicePrice|Status|Notes
+WA0002|ABH-3311|Three-wheeler|Sunil Bandara|075-5556666|Registered|Basic Wash|2026-12-07|10:00|2|500.00|CANCELLED|Cancelled: Customer rescheduled
+WA0005|VAN-8800|Van|Amal De Silva|077-8889999|Guest|Interior Cleaning|2026-12-07|12:00|1|2000.00|SCHEDULED|Deep clean seats

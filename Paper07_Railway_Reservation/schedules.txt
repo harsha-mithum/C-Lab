@@ -1,0 +1,6 @@
+# ScheduleID|TrainID|Source|Destination|TravelDate|DepartureTime|ArrivalTime|Status
+SCH001|TR001|Colombo Fort|Kandy|2026-12-15|06:00|08:45|ACTIVE
+SCH002|TR002|Colombo Fort|Nanu Oya|2026-12-15|07:00|13:15|ACTIVE
+SCH003|TR003|Colombo Fort|Matara|2026-12-15|15:40|19:10|ACTIVE
+SCH004|TR004|Colombo Fort|Badulla|2026-12-15|20:00|06:30|ACTIVE
+SCH005|TR005|Colombo Fort|Ella|2026-12-16|07:30|16:00|ACTIVE

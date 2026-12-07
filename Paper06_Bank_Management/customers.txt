@@ -1,0 +1,4 @@
+# CustomerID|Name|NIC|Phone|Address|CustomerType|RegisteredDate
+C001|Nimal Perera|901234567V|0771234567|12 Galle Road, Colombo|Regular|2026-12-07
+C002|Kamala Silva|882345678V|0712345678|45 Kandy Road, Kelaniya|Premium|2026-12-07
+C003|Sunil Fernando|551234567V|0763456789|88 Temple Lane, Moratuwa|Senior Citizen|2026-12-07

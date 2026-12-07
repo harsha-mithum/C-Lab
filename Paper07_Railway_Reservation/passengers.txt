@@ -1,0 +1,6 @@
+# PassengerID|Name|Age|Phone|Category
+P001|Amal Perera|45|0771112222|Disabled
+P002|Nimali Silva|38|0712223333|VIP
+P003|Sirisena Banda|68|0763334444|Senior Citizen
+P004|Kasun Fernando|29|0754445555|Regular
+P005|Kavindi Dias|21|0705556666|Student

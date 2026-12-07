@@ -1,0 +1,4 @@
+# TicketID|VehicleNumber|VehicleType|SlotCode|SlotNumber|OwnerName|Phone|CustomerCategory|EntryDate|EntryTime
+PK0002|WP-KX-5500|Car|C13|13|Kamal Silva|071-2223333|Guest|2026-12-07|09:15
+PK0004|NA-9901|Bus|B01|1|Ruwan Jayasinghe|077-4445555|Staff|2026-12-07|10:00
+PK0005|ABH-3311|Three-wheeler|T07|7|Sunil Bandara|075-5556666|Registered|2026-12-07|10:30

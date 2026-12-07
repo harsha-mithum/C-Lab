@@ -1,0 +1,3 @@
+# PaymentID|BillID|AccountNo|BillingMonth|PaymentDate|AmountPaid|BalanceAfter|Method|Reference
+PAY0001|BILL0001|ACC1001|2026-11|2026-11-18|2000.00|1600.00|Cash|RCP-101
+PAY0002|BILL0002|ACC1002|2026-11|2026-11-15|1472.50|0.00|Bank Transfer|TXN-8821

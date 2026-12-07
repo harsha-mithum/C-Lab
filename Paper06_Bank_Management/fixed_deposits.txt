@@ -1,0 +1,2 @@
+# FDID|AccountNumber|CustomerID|Principal|InterestRate|TermMonths|StartDate|MaturityDate|MaturityAmount|Status
+FD0001|ACC1004|C003|100000.00|9.00|12|2026-12-07|2027-12-07|109000.00|MATURED

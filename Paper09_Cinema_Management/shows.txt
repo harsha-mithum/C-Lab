@@ -1,0 +1,4 @@
+# ShowID|MovieID|HallID|ShowDate|StartTime|Capacity|BookedSeats
+S001|M001|1|2026-12-20|18:30|100|4
+S002|M002|4|2026-12-20|19:00|50|2
+S003|M003|2|2026-12-01|10:00|80|0

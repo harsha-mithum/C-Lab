@@ -1,0 +1,3 @@
+# PaymentID|ReservationID|CustomerID|CustomerCategory|RoomCategory|PaymentType|Nights|GrossCharge|Discount|CancellationFee|AmountPaid|PaymentDate
+PAY0001|RES0003|C003|Registered|Executive|CANCELLATION_FEE|0|36000.00|3600.00|3240.00|3240.00|2026-12-11
+PAY0002|RES0001|C001|VIP|Deluxe|CHECKOUT|3|24000.00|6000.00|0.00|18000.00|2026-12-13

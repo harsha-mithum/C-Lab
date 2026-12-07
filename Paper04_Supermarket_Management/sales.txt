@@ -1,0 +1,6 @@
+# SaleID|SaleDate|CustomerID|CustomerName|CustomerType|ItemCount|TotalUnits|Subtotal|DiscountRate|DiscountAmount|FinalAmount
+INV0001|2026-12-07|C001|Nimal Perera|Gold|2|17|13700.00|15.00|2055.00|11645.00
+INV0002|2026-12-07|C002|Kasuni Silva|Employee|2|12|28000.00|20.00|5600.00|22400.00
+INV0003|2026-12-07|C003|Ruwan Bandara|Silver|1|3|6600.00|10.00|660.00|5940.00
+INV0004|2026-12-07|WALKIN|Walk-in Customer|Regular|1|6|2100.00|0.00|0.00|2100.00
+INV0005|2026-12-08|C001|Nimal Perera|Gold|1|7|4550.00|15.00|682.50|3867.50
